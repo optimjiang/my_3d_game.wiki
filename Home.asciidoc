@@ -1,0 +1,2 @@
+Welcome to the my_3d_game wiki!
+在panda3D游戏图形库游戏demo上做的修改，主要用做学习用，理解3d图形相关原理等。
